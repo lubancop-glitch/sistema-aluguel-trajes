@@ -15,4 +15,4 @@ Gerenciamento de catálogo para locação de trajes sociais completos e peças a
 3. Digite o comando `flutter run -d chrome` para abrir o sistema no navegador.
 
 ## Uso de IA
-A inteligência artificial foi utilizada como ferramenta de apoio para tirar dúvidas sobre a sintaxe do Dart, revisar os widgets do Flutter (`ListView.builder`, `Card` e `ListTile`) e ajudar com os comandos do Git no VS Code. Todo o código foi testado e revisado pela dupla.
+A inteligência artificial foi utilizada como ferramenta de apoio para tirar dúvidas sobre a sintaxe do Dart e ajudar com os comandos do Git no VS Code. Todo o código foi testado e revisado pela dupla.
