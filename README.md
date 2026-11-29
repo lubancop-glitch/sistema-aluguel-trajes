@@ -20,7 +20,7 @@ samples, guidance on mobile development, and a full API reference.
 - Pérola Santana Lubanco Coelho
 
 ## Funcionalidades da E2
-- Cadastro e Persistência: Formulário completo para cadastrar novos trajes completos ou peças avulsas, salvando automaticamente via `shared_preferences`.
+- **Cadastro e Persistência:** Formulário completo para cadastrar novos trajes completos ou peças avulsas, salvando automaticamente via `shared_preferences`.
 - **Tela de Detalhes:** Exibe o valor base, o valor final calculado pela regra de negócio e permite alternar o status entre *Disponível* e *Alugado*.
 - **Extras Implementados:**
   1. **Validação com mensagem de erro:** Impede cadastro com campos vazios ou valores menores/iguais a zero, exibindo alerta em `SnackBar`.
