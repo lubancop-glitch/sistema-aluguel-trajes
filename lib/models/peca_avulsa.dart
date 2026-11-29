@@ -24,4 +24,24 @@ class PecaAvulsa extends Traje {
   double calcularAluguelFinal() {
     return valorAluguel * 0.95;
   }
+
+  @override
+  Map<String, dynamic> toMap() {
+    final mapa = super.toMap();
+    mapa['tipoClasse'] = 'PecaAvulsa';
+    mapa['tipoPeca'] = tipoPeca;
+    return mapa;
+  }
+
+  factory PecaAvulsa.fromMap(Map<String, dynamic> mapa) {
+    return PecaAvulsa(
+      id: mapa['id'],
+      nome: mapa['nome'],
+      categoriaEvento: mapa['categoriaEvento'],
+      status: mapa['status'] ?? 'Disponível',
+      observacao: mapa['observacao'],
+      valorAluguel: (mapa['valorAluguel'] as num).toDouble(),
+      tipoPeca: mapa['tipoPeca'] ?? 'Peça',
+    );
+  }
 }
